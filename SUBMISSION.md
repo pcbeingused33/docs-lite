@@ -5,7 +5,7 @@ Assignment: AI-Native Full Stack Developer (collaborative document editor)
 
 ## Links
 
-- Live product: LIVE_URL_PLACEHOLDER
+- Live product: https://docs-lite-mc84.onrender.com
 - Source repository: https://github.com/pcbeingused333/docs-lite
 - Walkthrough video: see `VIDEO_URL.txt`
 

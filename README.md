@@ -4,7 +4,7 @@ A lightweight collaborative document editor: rich-text editing, file import, and
 sharing with roles. Built as a 4-6 hour take-home; the scope is deliberately small
 and the cuts are listed in [ARCHITECTURE.md](ARCHITECTURE.md).
 
-**Live demo:** LIVE_URL_PLACEHOLDER
+**Live demo:** https://docs-lite-mc84.onrender.com
 (free hosting: the first request after idle can take up to a minute to wake the server)
 
 ## Demo accounts
