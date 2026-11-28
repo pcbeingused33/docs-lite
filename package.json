@@ -1,0 +1,56 @@
+{
+  "name": "docs-lite",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Lightweight collaborative document editor: rich text, file import, sharing with roles.",
+  "engines": {
+    "node": ">=20.11"
+  },
+  "scripts": {
+    "dev": "concurrently -k -n api,web \"tsx watch server/index.ts\" \"vite\"",
+    "build": "vite build",
+    "start": "tsx server/index.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "^0.6.1",
+    "@tiptap/extension-underline": "^3.35.1",
+    "@tiptap/pm": "^3.35.1",
+    "@tiptap/react": "^3.35.1",
+    "@tiptap/starter-kit": "^3.35.1",
+    "@types/express": "^5.0.6",
+    "@types/multer": "^2.3.0",
+    "@types/node": "^26.6.11",
+    "@types/pg": "^8.23.1",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@types/sanitize-html": "^2.16.2",
+    "@types/turndown": "^5.0.6",
+    "@vitejs/plugin-react": "^6.3.0",
+    "cookie": "^1.1.1",
+    "express": "^5.3.0",
+    "helmet": "^8.3.0",
+    "mammoth": "^1.13.0",
+    "marked": "^18.3.0",
+    "multer": "^2.5.0",
+    "pg": "^8.23.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.7",
+    "sanitize-html": "^2.18.2",
+    "tsx": "^4.23.15",
+    "turndown": "^7.2.5",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/supertest": "^7.2.1",
+    "concurrently": "^10.0.7",
+    "jszip": "^3.10.2",
+    "supertest": "^7.3.2",
+    "vitest": "^5.1.2"
+  }
+}

@@ -1,0 +1,6 @@
+Release checklist
+
+Freeze the branch on Tuesday.
+Tag the build on Wednesday.
+
+Announce in the team channel once the deploy is green.

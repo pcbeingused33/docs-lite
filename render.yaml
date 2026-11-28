@@ -1,0 +1,25 @@
+# Render Blueprint: one free web service + one free Postgres database.
+# Deploy: Render dashboard -> New -> Blueprint -> pick this repository -> Apply.
+services:
+  - type: web
+    name: docs-lite
+    runtime: node
+    plan: free
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: NODE_ENV
+        value: production
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: DATABASE_URL
+        fromDatabase:
+          name: docs-lite-db
+          property: connectionString
+
+databases:
+  - name: docs-lite-db
+    plan: free
