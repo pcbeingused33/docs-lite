@@ -8,5 +8,6 @@ export default defineConfig({
   plugins: [react()],
   build: { outDir: "../dist", emptyOutDir: true },
   server: { port: 5173, proxy: { "/api": "http://localhost:3000" } },
-  test: { root: ".", include: ["tests/**/*.test.ts"], environment: "node" },
+  // Generous timeouts: the embedded Postgres takes a few seconds to boot on a busy machine.
+  test: { root: ".", include: ["tests/**/*.test.ts"], environment: "node", hookTimeout: 60_000, testTimeout: 30_000 },
 } as never);
