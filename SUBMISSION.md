@@ -6,7 +6,7 @@ Assignment: AI-Native Full Stack Developer (collaborative document editor)
 ## Links
 
 - Live product: LIVE_URL_PLACEHOLDER
-- Source repository: REPO_URL_PLACEHOLDER
+- Source repository: https://github.com/pcbeingused333/docs-lite
 - Walkthrough video: see `VIDEO_URL.txt`
 
 ## Test accounts
